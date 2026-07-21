@@ -1,5 +1,7 @@
 # spice-card-bridge
 
+FOR FULL TRANSPARENCY THIS IS AI AUTHORED, I AM UNFORTUNATELY NOT THIS SMART.
+
 Polls an ACR122U-A9 (or any other PC/SC contactless reader) via `pcscd` and
 forwards card taps to a running SpiceAPI server as `card.insert` calls --
 i.e. it makes a physical reader behave like SpiceCompanion's card-swipe
